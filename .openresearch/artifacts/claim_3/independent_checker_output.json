@@ -1,5 +1,4 @@
 {
-  "assumption_3_1_and_3_2_audit": true,
-  "exact_query_fraction_check": true,
+  "method": "empirical first-hit quantiles versus exact minimax thresholds",
   "passed": true
 }

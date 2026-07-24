@@ -1,7 +1,7 @@
 {
-  "elapsed_seconds": 41.19326700002421,
+  "elapsed_seconds": 44.260727834000136,
   "fixed_command": "uv sync --frozen && .venv/bin/python repro/src/verify_smc.py",
-  "git_sha": "dcce92c8d65d0d21cad7f3c349c76a462ad1c878",
+  "git_sha": "79db365e8825b4b8b8a2c322009d952b92c6ce0f",
   "logical_cpu_count": 8,
   "numpy": "2.5.1",
   "platform": "macOS-26.5.2-arm64-arm-64bit",

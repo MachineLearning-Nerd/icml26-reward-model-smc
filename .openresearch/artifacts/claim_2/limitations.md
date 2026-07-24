@@ -1,4 +1,4 @@
 # Limitations and deviations
 
-- The executable family uses T divisible by three and integer L=2, exactly as Appendix C.
-- The lower bound is certified through the paper's no-guess oracle model, not ordinary unrestricted programs.
+- The theorem is for the oracle/no-guess class; unrestricted algorithms are outside its scope.
+- The minimax certificate, not a single empirical algorithm, supplies the universal randomized-algorithm quantifier.

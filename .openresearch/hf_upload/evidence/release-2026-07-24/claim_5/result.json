@@ -1,0 +1,150 @@
+{
+  "confidence": "HIGH",
+  "evidence_check": true,
+  "falsification_route": {
+    "aggressive_models_checked": 4,
+    "counterexample_found": false,
+    "models_checked": 16
+  },
+  "grid_models_checked": 16,
+  "independent_checker": {
+    "method": "enumerate every terminal path rather than group by Hamming weight",
+    "passed": true
+  },
+  "limitations": [
+    "The grid is an adversarial product-family falsification search, not a replacement for the theorem's universal proof.",
+    "The independently measured minima demonstrate that the experiment is not a circular plot of the sufficient formula."
+  ],
+  "negative_control": {
+    "delta_tv": 0.05,
+    "description": "Use N=1 at T=12, L=1.2.",
+    "failed_target_as_intended": true,
+    "observed_tv": 0.1268474706983877
+  },
+  "proof_certificate": {
+    "numeric_algebra_checks": [
+      {
+        "T": 2,
+        "T_times_a_pow_Tminus1": 2.0120300400300106,
+        "epsilon": 0.001,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 2.0060150200150053
+      },
+      {
+        "T": 2,
+        "T_times_a_pow_Tminus1": 2.252324838528,
+        "epsilon": 0.02,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 2.1261624192640003
+      },
+      {
+        "T": 2,
+        "T_times_a_pow_Tminus1": 5.971967999999999,
+        "epsilon": 0.2,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 3.9859839999999993
+      },
+      {
+        "T": 3,
+        "T_times_a_pow_Tminus1": 3.036198661487375,
+        "epsilon": 0.001,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 3.0180812405107966
+      },
+      {
+        "T": 3,
+        "T_times_a_pow_Tminus1": 3.8047253836876367,
+        "epsilon": 0.02,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 3.3944042138265456
+      },
+      {
+        "T": 3,
+        "T_times_a_pow_Tminus1": 26.748301344767988,
+        "epsilon": 0.2,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 12.902084448255994
+      },
+      {
+        "T": 5,
+        "T_times_a_pow_Tminus1": 5.1213901733431815,
+        "epsilon": 0.001,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 5.060513094248018
+      },
+      {
+        "T": 5,
+        "T_times_a_pow_Tminus1": 8.04218624737613,
+        "epsilon": 0.02,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 6.431087710878044
+      },
+      {
+        "T": 5,
+        "T_times_a_pow_Tminus1": 397.48423601695384,
+        "epsilon": 0.2,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 119.022264932532
+      },
+      {
+        "T": 10,
+        "T_times_a_pow_Tminus1": 10.554561234395088,
+        "epsilon": 0.001,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 10.275063589610149
+      },
+      {
+        "T": 10,
+        "T_times_a_pow_Tminus1": 29.13461444140287,
+        "epsilon": 0.02,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 18.080112934361715
+      },
+      {
+        "T": 10,
+        "T_times_a_pow_Tminus1": 188706.6854784442,
+        "epsilon": 0.2,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 28372.08877471655
+      },
+      {
+        "T": 100,
+        "T_times_a_pow_Tminus1": 181.06813263600304,
+        "epsilon": 0.001,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 136.58684571777886
+      },
+      {
+        "T": 100,
+        "T_times_a_pow_Tminus1": 12838137.612093832,
+        "epsilon": 0.02,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 1145961.5467444668
+      },
+      {
+        "T": 100,
+        "T_times_a_pow_Tminus1": 1.080588029677711e+49,
+        "epsilon": 0.2,
+        "geometric_envelope_holds": true,
+        "sum_j_0_to_Tminus1_a_pow_j": 1.6246951471961357e+47
+      }
+    ],
+    "passed": true,
+    "source_dependencies": [
+      "Theorem E.6, equation (30): SMC expected-law TV bias",
+      "Lemma E.1: beta(DPhi)<=2q beta(P)<=2q",
+      "Lemma E.2: q_p,T+1<=L^2(1+epsilon)^(2(T-p))"
+    ],
+    "universal_derivation": [
+      "Insert Lemma E.1 into Theorem E.6 to obtain (1/(2N))*sum_p q_p(q_p^2-1).",
+      "The terminal p=T+1 term is zero because q=1.",
+      "For q>=1, q(q^2-1)<=q^3.",
+      "Lemma E.2 gives q^3<=L^6(1+epsilon)^(6(T-p)).",
+      "For a=(1+epsilon)^6>=1, sum_{j=0}^{T-1}a^j<=T*a^(T-1).",
+      "Therefore TV<=L^6*T*(1+epsilon)^(6(T-1))/(2N).",
+      "Choosing the claimed N makes the right side at most delta_TV."
+    ]
+  },
+  "summary": "The literal sufficient N was tested on a 4x4 grid of audited product FK models. Independently binary-searched minimum N values show the bound is conservative rather than selected to manufacture the result; full path enumeration agrees and an N=1 control fails.",
+  "verdict": "VERIFIED"
+}

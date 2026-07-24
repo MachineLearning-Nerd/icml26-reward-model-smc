@@ -4,4 +4,4 @@ Verdict: **FALSIFIED**
 
 Evidence check: `PASS`
 
-The exact 2t*epsilon upper bound held on a nontrivial binary tree. However, the imported threshold consequence is false: a non-perfect product reward model has epsilon=0.100 >= 1/(2T)=0.050, yet SP-gSMC is exact (TV=0.0e+00).
+Theorem 4.3's upper bound passes at every prefix of a nontrivial 2^10-state tree. Four exact product-model counterexamples satisfy Assumption 3.2 at or above 1/(2T) while SP-gSMC has TV=0, falsifying only the imported universal failure sentence.

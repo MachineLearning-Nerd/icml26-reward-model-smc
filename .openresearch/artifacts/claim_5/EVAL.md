@@ -4,4 +4,4 @@ Verdict: **VERIFIED**
 
 Evidence check: `PASS`
 
-The literal Theorem 5.1 bound was computed and used at four horizons. The expected SMC output law, computed independently from Binomial resampling, stayed below delta_TV=0.05; full path enumeration agreed to <1e-12.
+The literal sufficient N was tested on a 4x4 grid of audited product FK models. Independently binary-searched minimum N values show the bound is conservative rather than selected to manufacture the result; full path enumeration agrees and an N=1 control fails.

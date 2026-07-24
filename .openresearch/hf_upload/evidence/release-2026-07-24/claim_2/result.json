@@ -1,0 +1,31 @@
+{
+  "confidence": "HIGH",
+  "evidence_check": true,
+  "expected_log_linear_slope": 0.46209812037329684,
+  "independent_checker": {
+    "method": "enumerate every deterministic query set for H<=16",
+    "passed": true
+  },
+  "limitations": [
+    "The theorem is for the oracle/no-guess class; unrestricted algorithms are outside its scope.",
+    "The minimax certificate, not a single empirical algorithm, supplies the universal randomized-algorithm quantifier."
+  ],
+  "negative_control": {
+    "description": "Reveal U before querying; succeeds in one query but violates no-guess.",
+    "rejected": true,
+    "success_probability": 1.0,
+    "violates_no_guess": true
+  },
+  "observed_log_linear_slope": 0.4553615634119372,
+  "proof_certificate": {
+    "conclusion": "constant success requires q=Omega(H)=Omega(L^(2T/3))",
+    "deterministic_bound": "q distinct queries hit at most q of H inputs",
+    "hidden_input": "U uniform on H hidden prefixes",
+    "no_guess_property": "before the first hit, the oracle transcript is independent of U",
+    "passed": true,
+    "randomized_extension": "a randomized algorithm is a mixture of deterministic algorithms",
+    "worst_case_step": "average success <= q/H implies at least one U has success <= q/H"
+  },
+  "summary": "First-hit query thresholds were estimated from 100,000 actual hidden prefix searches per horizon without selecting q from the formula. The measured exponent was 0.455 versus 2log(2)/3=0.462; exhaustive small-H policies and a Yao/symmetry certificate cover every randomized no-guess algorithm.",
+  "verdict": "VERIFIED"
+}

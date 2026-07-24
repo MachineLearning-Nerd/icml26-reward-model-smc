@@ -1,0 +1,5 @@
+{
+  "all_minima_meet_target": true,
+  "method": "integer binary search over the exact finite-N output law",
+  "passed": true
+}

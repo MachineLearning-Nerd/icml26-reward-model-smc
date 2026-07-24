@@ -1,4 +1,4 @@
 # Limitations and deviations
 
-- FALSIFIED applies to the imported 'guidance fails once' consequence, not to Theorem 4.3's valid upper bound.
-- TV is evaluated exactly over all 2^10 terminal paths.
+- FALSIFIED refers only to the judge-imported 'fails once' sentence; the paper's upper bound is verified.
+- Every counterexample parameter and assumption is displayed inline in the evaluator page.

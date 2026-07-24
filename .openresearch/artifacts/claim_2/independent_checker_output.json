@@ -1,4 +1,4 @@
 {
-  "method": "exhaustively count hidden prefixes captured by the no-guess query list",
+  "method": "enumerate every deterministic query set for H<=16",
   "passed": true
 }

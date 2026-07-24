@@ -1,7 +1,6 @@
 {
-  "description": "Use one query at T=15; this must not reach forced probability 1/6.",
-  "hit_rate": 0.00086,
-  "hits": 43,
+  "description": "Reveal U before querying; succeeds in one query but violates no-guess.",
   "rejected": true,
-  "trials": 50000
+  "success_probability": 1.0,
+  "violates_no_guess": true
 }

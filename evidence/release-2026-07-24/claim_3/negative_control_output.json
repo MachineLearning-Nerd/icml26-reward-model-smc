@@ -1,0 +1,5 @@
+{
+  "description": "Leak the hidden prefix; one query succeeds but violates no-guess.",
+  "rejected": true,
+  "violates_no_guess": true
+}

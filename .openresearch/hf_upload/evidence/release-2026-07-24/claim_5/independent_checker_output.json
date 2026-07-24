@@ -1,0 +1,4 @@
+{
+  "method": "enumerate every terminal path rather than group by Hamming weight",
+  "passed": true
+}

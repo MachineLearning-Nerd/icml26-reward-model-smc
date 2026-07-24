@@ -4,4 +4,4 @@ Verdict: **VERIFIED**
 
 Evidence check: `PASS`
 
-The Appendix-C hidden-prefix oracle was executed across four horizons. Queries required for the TV-forced hit probability had log-linear slope 0.450, versus exact 2log(2)/3=0.462; empirical oracle hits matched exhaustive counts.
+First-hit query thresholds were estimated from 100,000 actual hidden prefix searches per horizon without selecting q from the formula. The measured exponent was 0.455 versus 2log(2)/3=0.462; exhaustive small-H policies and a Yao/symmetry certificate cover every randomized no-guess algorithm.

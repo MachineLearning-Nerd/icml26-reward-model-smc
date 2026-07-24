@@ -1,0 +1,23 @@
+{
+  "confidence": "HIGH",
+  "counterexample_family_size": 4,
+  "evidence_check": true,
+  "independent_checker": {
+    "enumerated_T10_tv": 0.0,
+    "method": "closed-form product law and explicit path enumeration at T=10",
+    "passed": true
+  },
+  "limitations": [
+    "FALSIFIED refers only to the judge-imported 'fails once' sentence; the paper's upper bound is verified.",
+    "Every counterexample parameter and assumption is displayed inline in the evaluator page."
+  ],
+  "negative_control": {
+    "audited_epsilon": 0.02000000000000024,
+    "declared_epsilon": 0.01,
+    "description": "Underdeclare epsilon on the nontrivial prefix tree.",
+    "rejected": true
+  },
+  "summary": "Theorem 4.3's upper bound passes at every prefix of a nontrivial 2^10-state tree. Four exact product-model counterexamples satisfy Assumption 3.2 at or above 1/(2T) while SP-gSMC has TV=0, falsifying only the imported universal failure sentence.",
+  "theorem_4_3_bound_verified": true,
+  "verdict": "FALSIFIED"
+}

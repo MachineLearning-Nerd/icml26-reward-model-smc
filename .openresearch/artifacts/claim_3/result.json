@@ -1,22 +1,71 @@
 {
+  "confidence": "HIGH",
   "evidence_check": true,
-  "expected_log_linear_slope": 0.46209812037329684,
+  "falsification_route": {
+    "candidates_checked": 19,
+    "counterexample_found": false,
+    "route": "seek a noninteger-epsilon violation of rounded cardinality or forced positive hit probability"
+  },
   "independent_checker": {
-    "assumption_3_1_and_3_2_audit": true,
-    "exact_query_fraction_check": true,
+    "method": "empirical first-hit quantiles versus exact minimax thresholds",
     "passed": true
   },
   "limitations": [
-    "Appendix C writes B=1+epsilon although B is a branching integer; this route directly covers epsilon=1.",
-    "A separate route is still desirable for noninteger epsilon in (0,1)."
+    "The noninteger construction uses an explicit binary prefix code and a nonuniform autoregressive reference, both allowed by the stated model.",
+    "This validates the paper's hard-family mechanism, not unrestricted algorithms outside the oracle model."
   ],
   "negative_control": {
-    "description": "Leak hidden u directly; one query succeeds but violates the paper's oracle/no-guess premise.",
-    "hit_rate": 1.0,
-    "rejected_as_counterexample": true,
-    "violates_oracle_model": true
+    "description": "Leak the hidden prefix; one query succeeds but violates no-guess.",
+    "rejected": true,
+    "violates_no_guess": true
   },
-  "observed_log_linear_slope": 0.4497486215466278,
-  "summary": "The same executed hard family was audited under Assumption 3.2 with epsilon=1 and B=1+epsilon=2. Its query slope matches 2log(1+epsilon)/3 (0.450 observed, 0.462 exact).",
+  "proof_certificate": {
+    "assumption_audit": [
+      "The reference law assigns probability 1/H to each encoded prefix.",
+      "For t<=2m, V is constant and the Bellman ratio is one.",
+      "For the last m steps, V multiplies by 1+epsilon on the hidden prefix and by its reciprocal otherwise.",
+      "Thus Assumption 3.1 holds with L>=1+epsilon and Assumption 3.2 holds with exactly epsilon.",
+      "The hidden target mass is a^(2m)/(a^(2m)+H-1)>=1/2 for a=1+epsilon."
+    ],
+    "asymptotic_consequence": "H=Omega((1+epsilon)^(2m)) despite integer cardinality",
+    "construction": "Encode H=floor((1+epsilon)^(2m)) equiprobable messages as distinct binary prefixes of length 2m; pad unused positions deterministically under an autoregressive reference law.",
+    "integer_resolution": "for x>=2, floor(x)>=x/2",
+    "passed": true,
+    "tested_noninteger_epsilons": [
+      0.25,
+      0.5
+    ]
+  },
+  "slope_checks": [
+    {
+      "absolute_error": 0.012964036781226845,
+      "base_1_plus_epsilon": 1.25,
+      "epsilon": 0.25,
+      "expected_2log_base_over_3": 0.1487623675428065,
+      "measured_log_linear_slope": 0.13579833076157966
+    },
+    {
+      "absolute_error": 0.017495487421246014,
+      "base_1_plus_epsilon": 1.5,
+      "epsilon": 0.5,
+      "expected_2log_base_over_3": 0.2703100720721096,
+      "measured_log_linear_slope": 0.2528145846508636
+    },
+    {
+      "absolute_error": 0.008197245426784128,
+      "base_1_plus_epsilon": 2.0,
+      "epsilon": 1.0,
+      "expected_2log_base_over_3": 0.46209812037329684,
+      "measured_log_linear_slope": 0.4539008749465127
+    },
+    {
+      "absolute_error": 0.0033178369307380606,
+      "base_1_plus_epsilon": 3.0,
+      "epsilon": 2.0,
+      "expected_2log_base_over_3": 0.7324081924454066,
+      "measured_log_linear_slope": 0.7290903555146685
+    }
+  ],
+  "summary": "Actual first-hit thresholds match the guided lower-bound exponent for epsilon=0.25, 0.5, 1, and 2. A binary prefix-code certificate resolves noninteger 1+epsilon without treating a noninteger as a branch count, and a dedicated falsification search found no premise-satisfying contradiction.",
   "verdict": "VERIFIED"
 }

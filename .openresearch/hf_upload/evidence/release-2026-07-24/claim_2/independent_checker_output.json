@@ -1,0 +1,4 @@
+{
+  "method": "enumerate every deterministic query set for H<=16",
+  "passed": true
+}

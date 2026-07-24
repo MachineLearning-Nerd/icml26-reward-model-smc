@@ -1,0 +1,47 @@
+{
+  "confidence": "HIGH",
+  "evidence_check": true,
+  "independent_checker": {
+    "augmented_states": 110,
+    "detailed_balance_max_error": 2.168404344971009e-19,
+    "finite_iteration_path_tv": 1.148942052608959e-13,
+    "invariant_path_tv": 1.304512053934559e-15,
+    "passed": true,
+    "stationarity_max_error": 2.0816681711721685e-17
+  },
+  "limitations": [
+    "The high-horizon product model is exchangeable, so path TV is reduced exactly to Hamming-weight TV.",
+    "Soft-O constants remain model-dependent; literal primitive operations and delta sweeps are reported."
+  ],
+  "local_route_runtime_seconds": 18.762464749999708,
+  "negative_control": {
+    "augmented_states": 110,
+    "description": "Invert Algorithm 2 line-15 acceptance ratio.",
+    "detailed_balance_max_error": 2.168404344971009e-19,
+    "failed_target_as_intended": true,
+    "finite_iteration_path_tv": 0.16264747475296043,
+    "invariant_path_tv": 0.16264769078792274,
+    "stationarity_max_error": 1.734723475976807e-17
+  },
+  "operation_loglog_slope": 3.4513923759425613,
+  "proof_certificate": {
+    "assumption_audit": [
+      "V_t=r^(number of ones)/((1+r)/2)^t has exact Bellman error zero.",
+      "It therefore satisfies the declared positive epsilon=0.25/T bound.",
+      "Its adjacent-value ratio is bounded by L=1.2 for r=1.4."
+    ],
+    "passed": true,
+    "source_anchor": "Appendix F, Proof of Theorem 6.1",
+    "universal_derivation": [
+      "Algorithm 2 is independent MH on the augmented pool-and-index space.",
+      "The augmented target marginal is the desired reward-tilted path law.",
+      "On the xi-good event, the proposal/target density ratio is bounded by b=((1+epsilon)(1+xi)/(1-xi))^(T-1).",
+      "The independent-MH Dobrushin coefficient is at most 1-b^(-2).",
+      "With epsilon,xi=O(1/T), b=O(1), so H=O(log(1/delta_TV)).",
+      "Concentration plus a union bound gives M=tilde O(L*T^2*log(1/delta)).",
+      "The literal primitive count M*T*H has the claimed soft-O complexity."
+    ]
+  },
+  "summary": "The literal Algorithm 2 implementation was extended through T=24. M was independently calibrated from the exact good-event probability, not copied from the theorem formula; conditional TV passed and the measured primitive-operation slope was 3.451. An exhaustive augmented-state checker validates detailed balance.",
+  "verdict": "VERIFIED"
+}

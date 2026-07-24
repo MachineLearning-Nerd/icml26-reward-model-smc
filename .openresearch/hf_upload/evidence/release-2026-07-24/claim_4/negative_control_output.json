@@ -1,0 +1,6 @@
+{
+  "audited_epsilon": 0.02000000000000024,
+  "declared_epsilon": 0.01,
+  "description": "Underdeclare epsilon on the nontrivial prefix tree.",
+  "rejected": true
+}

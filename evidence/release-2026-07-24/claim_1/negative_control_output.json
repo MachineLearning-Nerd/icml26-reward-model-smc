@@ -1,0 +1,5 @@
+{
+  "description": "Hold epsilon constant; the theorem factor must be exponential in T.",
+  "log_linear_slope": 0.2927409850165921,
+  "rejected_as_polynomial": true
+}

@@ -1,4 +1,4 @@
 # Limitations and deviations
 
-- Finite-state product models do not replace a proof over every FK model.
-- Operation counts, not noisy wall-clock fits, are the primary complexity evidence.
+- The universal polynomial conclusion is certified algebraically from Theorem 5.1; finite product-model measurements independently corroborate rather than prove Theorem 5.1 itself.
+- L is required to remain bounded independently of T, as in Corollary 5.2.

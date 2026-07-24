@@ -1,0 +1,6 @@
+{
+  "delta_tv": 0.05,
+  "description": "Use N=1 at T=12, L=1.2.",
+  "failed_target_as_intended": true,
+  "observed_tv": 0.1268474706983877
+}

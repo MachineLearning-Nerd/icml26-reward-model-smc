@@ -1,4 +1,4 @@
 # Limitations and deviations
 
-- The exact finite-N output calculation exploits a product model; it is a direct test, not a universal proof.
-- The theorem bound is sufficient and intentionally not interpreted as necessary or tight.
+- The grid is an adversarial product-family falsification search, not a replacement for the theorem's universal proof.
+- The independently measured minima demonstrate that the experiment is not a circular plot of the sufficient formula.

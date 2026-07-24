@@ -1,0 +1,25 @@
+{
+  "allowed_verdicts": [
+    "VERIFIED",
+    "FALSIFIED",
+    "BLOCKED"
+  ],
+  "anchors": [
+    "S3.Thmtheorem1",
+    "S3.Thmtheorem2",
+    "S4.Thmtheorem2",
+    "A3"
+  ],
+  "claim": 3,
+  "fixed_command": "uv sync --frozen && .venv/bin/python repro/src/verify_smc.py",
+  "git_sha": "79db365e8825b4b8b8a2c322009d952b92c6ce0f",
+  "paper_sha256": "1cf1d6e6c89a5fa9df919a4872166eb21db7e8b6d08ac419c37fdeda52b73fb3",
+  "quantifiers": "Worst case over inputs; every randomized no-guess algorithm; epsilon in (0,L-1]. Noninteger 1+epsilon is represented by floor((1+epsilon)^(2m)) equiprobable binary prefix codes rather than an invalid noninteger branch count.",
+  "seeds": [
+    260201381,
+    260201382,
+    260201383,
+    260201384
+  ],
+  "statement": "The same oracle lower bound is Omega((1+epsilon)^(2T/3)) when both ratio and Bellman-error assumptions hold."
+}

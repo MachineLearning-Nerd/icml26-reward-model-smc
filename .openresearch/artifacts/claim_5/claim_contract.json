@@ -11,7 +11,7 @@
   ],
   "claim": 5,
   "fixed_command": "uv sync --frozen && .venv/bin/python repro/src/verify_smc.py",
-  "git_sha": "dcce92c8d65d0d21cad7f3c349c76a462ad1c878",
+  "git_sha": "79db365e8825b4b8b8a2c322009d952b92c6ce0f",
   "paper_sha256": "1cf1d6e6c89a5fa9df919a4872166eb21db7e8b6d08ac419c37fdeda52b73fb3",
   "quantifiers": "T>=2; delta_TV in (0,1); expected empirical output law after terminal resampling; the condition is sufficient, not necessary.",
   "seeds": [

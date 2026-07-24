@@ -6,6 +6,55 @@
   "root": {
     "children": [
       {
+        "children": [
+          {
+            "children": [],
+            "file": "pages/claim-1-v2/page.md",
+            "slug": "claim-1-v2",
+            "title": "Claim 1: VERIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/claim-2-v2/page.md",
+            "slug": "claim-2-v2",
+            "title": "Claim 2: VERIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/claim-3-v2/page.md",
+            "slug": "claim-3-v2",
+            "title": "Claim 3: VERIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/claim-4-v2/page.md",
+            "slug": "claim-4-v2",
+            "title": "Claim 4: FALSIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/claim-5-v2/page.md",
+            "slug": "claim-5-v2",
+            "title": "Claim 5: VERIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/claim-6-v2/page.md",
+            "slug": "claim-6-v2",
+            "title": "Claim 6: VERIFIED"
+          },
+          {
+            "children": [],
+            "file": "pages/executable-source-v2/page.md",
+            "slug": "executable-source-v2",
+            "title": "Complete executable source"
+          }
+        ],
+        "file": "pages/current-verification-v2/page.md",
+        "slug": "current-verification-v2",
+        "title": "CURRENT: claim-faithful verification v2"
+      },
+      {
         "children": [],
         "file": "pages/overview/page.md",
         "slug": "overview",
@@ -27,7 +76,7 @@
         "children": [],
         "file": "pages/verification-run/page.md",
         "slug": "verification-run",
-        "title": "Verification run"
+        "title": "Historical rejected verification (0/12; superseded)"
       },
       {
         "children": [],
@@ -53,5 +102,5 @@
     "paper-MrIDZjIsNF"
   ],
   "title": "Repro - On the Power of Approximate Reward Models for Inference-Time Scaling",
-  "updated_at": "2026-07-23T00:00:00+00:00"
+  "updated_at": "2026-07-24T00:00:00+00:00"
 }
