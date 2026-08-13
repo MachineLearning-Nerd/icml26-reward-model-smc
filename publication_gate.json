@@ -1,12 +1,32 @@
 {
-  "paper": "MrIDZjIsNF",
+  "repository": "MachineLearning-Nerd/icml26-reward-model-smc",
+  "paper_title": "On the Power of (Approximate) Reward Models for Inference-Time Scaling: Sequential Monte Carlo and Beyond",
+  "paper_arxiv": "2602.01381v1",
+  "paper_openreview": "MrIDZjIsNF",
+  "authors": [
+    "Youheng Zhu",
+    "Yiping Lu"
+  ],
+  "status": "VERIFIED_SCOPED_WITH_ONE_FALSIFIED_IMPORTED_CONSEQUENCE",
   "tests_passed": true,
-  "publication_gate_passed": true,
+  "evidence_release_gate_passed": true,
+  "publication_gate_passed": false,
+  "claims_total": 6,
   "claims_verified": 5,
   "claims_falsified": 1,
-  "claims_total": 6,
-  "arxiv": "2602.01381",
+  "claim_status": {
+    "claim_1": "VERIFIED_SCOPED",
+    "claim_2": "VERIFIED_SCOPED",
+    "claim_3": "VERIFIED_SCOPED",
+    "claim_4": "FALSIFIED_IMPORTED_THRESHOLD",
+    "claim_5": "VERIFIED_SCOPED",
+    "claim_6": "VERIFIED_SCOPED"
+  },
+  "falsification_scope": "Theorem 4.3's TV upper bound is supported; only the imported universal failure-threshold consequence is falsified.",
+  "authoritative_evidence": "evidence/release-2026-07-24",
+  "evidence_git_sha": "79db365e8825b4b8b8a2c322009d952b92c6ce0f",
   "publication_status": "awaiting_judge",
+  "hf_space": "DineshAI/MrIDZjIsNF",
   "hf_revision": "e646b236a4ba1e68b5bc246fb48a2d9f6113e4dd",
   "live_judged_score": "0/12",
   "score_increase_claimed": false

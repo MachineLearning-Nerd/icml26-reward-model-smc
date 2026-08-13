@@ -1,5 +1,12 @@
 # Repro - On the Power of Approximate Reward Models for Inference-Time Scaling
 
+**Paper:** [On the Power of (Approximate) Reward Models for Inference-Time
+Scaling: Sequential Monte Carlo and Beyond](https://arxiv.org/abs/2602.01381v1),
+by **Youheng Zhu and Yiping Lu**. This is an independent reproduction audit;
+the evidence release is internally passed, the live judge score remains
+**0/12**, and claim 4's imported threshold consequence is falsified while its
+Theorem 4.3 upper bound is supported.
+
 ## Current evidence
 
 | Page |

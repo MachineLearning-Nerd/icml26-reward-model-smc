@@ -1,5 +1,10 @@
 # Commands and provenance
 
+The commands below are historical provenance captured before the repository
+cleanup. References to `master` and `orx/*` are intentionally preserved as
+the exact commands that produced the original release; see
+[`BRANCH_AUDIT.md`](../../BRANCH_AUDIT.md) for their current names.
+
 ## Fixed experiment command
 
 This command was inherited unchanged by every node:

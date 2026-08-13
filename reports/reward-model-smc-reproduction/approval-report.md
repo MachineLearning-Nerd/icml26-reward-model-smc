@@ -26,7 +26,7 @@ judge, raw/checker/control links, and a complete executable-source page.
 
 ## Winning experiment
 
-- Branch: `orx/evaluator-blind-criticism-audit`
+- Historical winning branch before cleanup: `audit/evaluator-blind-criticism`
 - Git SHA: `79db365e8825b4b8b8a2c322009d952b92c6ce0f`
 - Formal run: `5882470e-ab8c-4432-a3b1-67fe4df44f4a`
 - Fixed command: `uv sync --frozen && .venv/bin/python repro/src/verify_smc.py`
@@ -66,7 +66,8 @@ delete operation:
   navigation
 - Final Space tree: 171 files
 - GitHub exact-text mirror commit:
-  `18eecce5f952dab02936c18d1241b197b5c8a359`; `master` was fast-forwarded
+  `18eecce5f952dab02936c18d1241b197b5c8a359`; the former `master` publication
+  branch was fast-forwarded and is now named `main`
   non-force and verified with `git ls-remote`
 - Publication status: `awaiting_judge`
 - Live judged score: still `0/12`; no score increase claimed

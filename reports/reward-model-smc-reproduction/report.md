@@ -118,12 +118,12 @@ frozen judged baseline
 └── independent statistical scaling stress test
 ```
 
-- [Exact finite-state branch](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/exact-finite-state-theorem-harness)
-- [Independent statistical sibling](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/statistical-scaling-stress-test)
-- [Cumulative MH branch](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/cumulative-evidence-and-resampling-pool-mh)
-- [Release-candidate branch](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/release-candidate-cumulative-evidence)
-- [Judge-visible v2 branch](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/independent-complexity-and-judge-visible-v2)
-- [Evaluator-blind audit branch](https://github.com/MachineLearning-Nerd/icml26-repro-MrIDZjIsNF-reward-model-smc/tree/orx/evaluator-blind-criticism-audit)
+- [Exact finite-state branch](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/research/exact-finite-state-theorem-harness)
+- [Independent statistical sibling](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/research/statistical-scaling-stress-test)
+- [Cumulative MH branch](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/research/cumulative-evidence-resampling-pool-mh)
+- [Release-candidate branch](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/release/reward-model-smc-candidate)
+- [Judge-visible v2 branch](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/research/independent-complexity-judge-visible-v2)
+- [Evaluator-blind audit branch](https://github.com/MachineLearning-Nerd/icml26-reward-model-smc/tree/audit/evaluator-blind-criticism)
 
 ## Reproducibility and limits
 
